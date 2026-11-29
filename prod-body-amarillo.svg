@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#fff8dc"/>
+  <path d="M125 42 L145 34 Q160 44 175 34 L195 42 L208 68 L190 76 L184 64 L184 122 L160 138 L136 122 L136 64 L130 76 L112 68 Z" fill="#ffe082" stroke="#2c3e50" stroke-width="3"/>
+  <text x="160" y="88" font-size="18" text-anchor="middle">⭐</text>
+</svg>

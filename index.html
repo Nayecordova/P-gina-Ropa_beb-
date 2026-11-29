@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PequeNube - Tienda de Ropa de Bebé</title>
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="components.css" />
+</head>
+<body>
+
+  <!-- 1. HEADER con hipervínculos a cada pestaña de la misma página -->
+  <header class="header">
+    <a href="#inicio" class="header__logo">🍼 PequeNube</a>
+    <nav class="header__nav">
+      <a href="#inicio" class="header__link">Inicio</a>
+      <a href="#categorias" class="header__link">Categorías</a>
+      <a href="#productos" class="header__link">Ropita</a>
+      <a href="#pedido" class="header__link">Pedir</a>
+      <a href="#contacto" class="header__link">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+
+    <!-- PESTAÑA 1: INICIO (#inicio) con Banner y Carrusel de Imágenes -->
+    <section class="tab-panel tab-panel--default" id="inicio">
+      <div class="hero">
+        <!-- Controles radio del carrusel -->
+        <input class="hero__radio" type="radio" name="banner-carrusel" id="slide-1" checked />
+        <input class="hero__radio" type="radio" name="banner-carrusel" id="slide-2" />
+        <input class="hero__radio" type="radio" name="banner-carrusel" id="slide-3" />
+
+        <div class="hero__slides">
+          <!-- Slide 1: Invitación a participar en ofertas -->
+          <div class="hero__slide hero__slide--ofertas">
+            <span class="hero__badge">🔥 Oferta Especial de la Semana</span>
+            <h1 class="hero__title">¡Participa en nuestras ofertas dulces para tu bebé!</h1>
+            <p class="hero__description">
+              Aprovecha hasta un 30% de descuento en packs de recién nacido y participa por una canastilla sorpresa con tu primera compra.
+            </p>
+            <img class="hero__image" src="banner-ofertas.svg" alt="Banner de ofertas especiales en ropa de bebé" />
+            <a href="#pedido" class="btn btn--secondary hero__button">Participar en ofertas</a>
+            <a href="#productos" class="btn btn--primary hero__button">Ver prendas en oferta</a>
+          </div>
+
+          <!-- Slide 2: Disfrutar de productos novedosos -->
+          <div class="hero__slide hero__slide--novedades">
+            <span class="hero__badge">✨ Nuevos Lanzamientos</span>
+            <h2 class="hero__title">Disfruta de productos novedosos y ultra suaves</h2>
+            <p class="hero__description">
+              Conoce nuestros nuevos enterizos con cierre magnético, telas de bambú respirables y diseños pastel pensados para cuidar su piel.
+            </p>
+            <img class="hero__image" src="banner-novedades.svg" alt="Banner de productos novedosos para bebé" />
+            <a href="#productos" class="btn btn--primary hero__button">Explorar novedades</a>
+            <a href="#categorias" class="btn btn--secondary hero__button">Ver categorías</a>
+          </div>
+
+          <!-- Slide 3: Canastillas y beneficios -->
+          <div class="hero__slide hero__slide--temporada">
+            <span class="hero__badge">🎁 Envío Gratis</span>
+            <h2 class="hero__title">Arma tu canastilla personalizada con amor</h2>
+            <p class="hero__description">
+              Combina bodies, pijamas y accesorios en tonos azul bebé y rosa pastel con empaque de regalo incluido.
+            </p>
+            <img class="hero__image" src="banner-canastilla.svg" alt="Banner de canastilla personalizada para bebé" />
+            <a href="#pedido" class="btn btn--primary hero__button">Armar mi pedido</a>
+            <a href="#contacto" class="btn btn--secondary hero__button">Consultar tallas</a>
+          </div>
+        </div>
+
+        <!-- Botones para cambiar entre las imágenes del carrusel -->
+        <div class="hero__controls" aria-label="Cambiar diapositiva del banner">
+          <label class="hero__dot" for="slide-1">1. Ofertas</label>
+          <label class="hero__dot" for="slide-2">2. Novedades</label>
+          <label class="hero__dot" for="slide-3">3. Canastillas</label>
+        </div>
+      </div>
+    </section>
+
+    <!-- PESTAÑA 2: CATEGORÍAS (#categorias) -->
+    <section class="tab-panel" id="categorias">
+      <div class="category">
+        <h2 class="category__title">Categorías de Ropita</h2>
+        <p>Elige una sección para explorar nuestras prendas:</p>
+        <ul class="category__list">
+          <li class="category__item">
+            <a href="#productos" class="category__button category__button--active">Recién Nacido (0-3m)</a>
+          </li>
+          <li class="category__item">
+            <a href="#productos" class="category__button">Bodies de Algodón</a>
+          </li>
+          <li class="category__item">
+            <a href="#productos" class="category__button">Pijamas Suaves</a>
+          </li>
+          <li class="category__item">
+            <a href="#productos" class="category__button">Vestidos y Overoles</a>
+          </li>
+          <li class="category__item">
+            <a href="#productos" class="category__button">Gorritos y Medias</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PESTAÑA 3: ROPITA / CARDS (#productos) con más productos -->
+    <section class="tab-panel" id="productos">
+      <h2 class="section-title">Nuestra Colección de Ropita</h2>
+      <div class="cards-grid">
+
+        <article class="card card--featured">
+          <span class="card__tag">⭐ Oferta 20% OFF</span>
+          <img class="card__image" src="prod-conjunto-azul.svg" alt="Conjunto Azul Bebé" />
+          <h3 class="card__title">Conjunto Azul Bebé</h3>
+          <p class="card__description">Body manga larga y pantalón con piecitos en algodón Pima suave.</p>
+          <p class="card__price">$25.00</p>
+          <a href="#pedido" class="btn btn--primary card__button">Comprar ahora</a>
+        </article>
+
+        <article class="card">
+          <span class="card__tag">✨ Novedad</span>
+          <img class="card__image" src="prod-pijama-rosa.svg" alt="Pijama Rosa Pastel" />
+          <h3 class="card__title">Pijama Rosa Pastel</h3>
+          <p class="card__description">Enterizo con broches suaves para dormir cómodo toda la noche.</p>
+          <p class="card__price">$20.00</p>
+          <a href="#pedido" class="btn btn--secondary card__button">Comprar ahora</a>
+        </article>
+
+        <article class="card">
+          <span class="card__tag">🌟 Nuevo</span>
+          <img class="card__image" src="prod-body-amarillo.svg" alt="Body Estrellita Vainilla" />
+          <h3 class="card__title">Body Estrellita Vainilla</h3>
+          <p class="card__description">Tela hipoalergénica transpirable ideal para días cálidos.</p>
+          <p class="card__price">$14.50</p>
+          <a href="#pedido" class="btn btn--primary card__button">Comprar ahora</a>
+        </article>
+
+        <article class="card">
+          <span class="card__tag">🌸 Colección 2026</span>
+          <img class="card__image" src="prod-vestido-pastel.svg" alt="Vestido Nube Floral" />
+          <h3 class="card__title">Vestido Nube Floral</h3>
+          <p class="card__description">Vestido ligero en rosa pastel con cinturón suave en azul cielo.</p>
+          <p class="card__price">$28.00</p>
+          <a href="#pedido" class="btn btn--secondary card__button">Comprar ahora</a>
+        </article>
+
+        <article class="card">
+          <span class="card__tag">🧸 Favorito</span>
+          <img class="card__image" src="prod-overol-nube.svg" alt="Overol Osito Cielo" />
+          <h3 class="card__title">Overol Osito Cielo</h3>
+          <p class="card__description">Jardinera de felpa liviana con tirantes ajustables para bebé.</p>
+          <p class="card__price">$30.00</p>
+          <a href="#pedido" class="btn btn--primary card__button">Comprar ahora</a>
+        </article>
+
+        <article class="card">
+          <span class="card__tag">Últimas unidades</span>
+          <img class="card__image" src="prod-kit-medias.svg" alt="Kit Medias y Gorrito" />
+          <h3 class="card__title">Kit Medias y Gorrito</h3>
+          <p class="card__description">Set tejido a mano ideal para proteger al recién nacido del frío.</p>
+          <p class="card__price">$12.00</p>
+          <button type="button" class="btn btn--disabled card__button" disabled>Agotado</button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PESTAÑA 4: FORMULARIO DE PEDIDO (#pedido) -->
+    <section class="tab-panel" id="pedido">
+      <form class="form">
+        <h2 class="form__title">Realizar Pedido o Participar en Ofertas</h2>
+
+        <div class="form__group">
+          <label class="form__label" for="nombre">Tu nombre</label>
+          <input class="form__input" id="nombre" type="text" value="María López" />
+          <span class="form__message form__message--success">Nombre válido</span>
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="prenda">Prenda elegida</label>
+          <select class="form__input" id="prenda">
+            <option>Conjunto Azul Bebé - $25.00</option>
+            <option>Pijama Rosa Pastel - $20.00</option>
+            <option>Body Estrellita Vainilla - $14.50</option>
+            <option>Vestido Nube Floral - $28.00</option>
+            <option>Overol Osito Cielo - $30.00</option>
+          </select>
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="correo">Correo electrónico (ejemplo de error)</label>
+          <input class="form__input form__input--error" id="correo" type="email" value="maria.com" />
+          <span class="form__message">Por favor escribe un correo válido</span>
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="descuento">Código de oferta aplicado (deshabilitado)</label>
+          <input class="form__input" id="descuento" type="text" value="OFERTABEBE30" disabled />
+        </div>
+
+        <button type="submit" class="btn btn--primary form__button">Enviar pedido</button>
+      </form>
+    </section>
+
+    <!-- PESTAÑA 5: CONTACTO (#contacto) -->
+    <section class="tab-panel" id="contacto">
+      <div class="hero">
+        <h2 class="hero__title">Contáctanos</h2>
+        <p class="hero__description">
+          ¿Tienes dudas sobre tallas, promociones o envíos? Escríbenos y te ayudamos a elegir la mejor ropita para tu bebé.
+        </p>
+        <img class="hero__image" src="banner-canastilla.svg" alt="Atención al cliente PequeNube" />
+        <a href="#inicio" class="btn btn--primary hero__button">Volver al inicio</a>
+        <a href="#pedido" class="btn btn--secondary hero__button">Ir a pedir</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 6. FOOTER con hipervínculos internos -->
+  <footer class="footer">
+    <p class="footer__text">PequeNube © 2026 - Tienda de ropa de bebé</p>
+    <div class="footer__social">
+      <a href="#inicio" class="footer__link">Inicio</a>
+      <a href="#categorias" class="footer__link">Categorías</a>
+      <a href="#productos" class="footer__link">Ropita</a>
+      <a href="#pedido" class="footer__link">Pedir</a>
+      <a href="#contacto" class="footer__link">Contacto</a>
+    </div>
+  </footer>
+
+</body>
+</html>

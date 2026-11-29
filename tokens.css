@@ -1,0 +1,39 @@
+/* Tokens del sistema de diseño - Tienda de ropa de bebé */
+:root {
+  /* Colors */
+  --color-main: #7cc0ff;          /* Azul bebé principal para botones y detalles */
+  --color-secondary: #ffa8cc;     /* Rosa pastel para botones secundarios y etiquetas */
+  --color-accent: #ffe082;        /* Amarillo suave para ofertas o avisos */
+  --color-background: #fff8fb;    /* Fondo rosado muy clarito de la página */
+  --color-surface: #ffffff;       /* Fondo blanco para tarjetas y cajas */
+  --color-text: #2c3e50;          /* Azul oscuro para que el texto se lea bien */
+  --color-error: #e74c3c;         /* Rojo para mensajes de error */
+  --color-success: #27ae60;       /* Verde para mensajes correctos */
+
+  /* Typography */
+  --font-family: 'Verdana', sans-serif;                  /* Fuente general */
+  --font-heading: 'Comic Sans MS', cursive, sans-serif;  /* Fuente llamativa para títulos */
+  --font-body: 'Verdana', sans-serif;                    /* Fuente clara para párrafos */
+  --font-small: 14px;             /* Texto pequeño */
+  --font-base: 16px;              /* Texto normal */
+  --font-large: 24px;             /* Texto grande para títulos */
+  --font-weight: 700;             /* Negrita */
+  --line-height: 1.5;             /* Altura de línea */
+
+  /* Spacing */
+  --spacing-small: 8px;           /* Espaciado pequeño */
+  --spacing-medium: 16px;         /* Espaciado mediano */
+  --spacing-large: 24px;          /* Espaciado grande */
+  --spacing-xl: 40px;             /* Espaciado extra grande */
+
+  /* Border radius */
+  --radius-small: 6px;            /* Bordes poco redondeados */
+  --radius-medium: 12px;          /* Bordes medianos */
+  --radius-large: 20px;           /* Bordes muy redondeados */
+  --radius-full: 999px;           /* Bordes redondos tipo píldora */
+
+  /* Shadows */
+  --shadow-small: 0 2px 5px rgba(0, 0, 0, 0.08);   /* Sombra suave */
+  --shadow-medium: 0 4px 10px rgba(0, 0, 0, 0.12); /* Sombra normal para tarjetas */
+  --shadow-large: 0 8px 18px rgba(0, 0, 0, 0.16);  /* Sombra grande para destacados */
+}

@@ -1,0 +1,471 @@
+/* Estilos generales */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--font-base);
+  line-height: var(--line-height);
+}
+
+/* 1. HEADER */
+.header {
+  background-color: var(--color-surface);
+  padding: var(--spacing-medium) var(--spacing-large);
+  box-shadow: var(--shadow-small);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-medium);
+}
+
+.header__logo {
+  font-family: var(--font-heading);
+  font-size: var(--font-large);
+  font-weight: var(--font-weight);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.header__nav {
+  display: flex;
+  gap: var(--spacing-small);
+  flex-wrap: wrap;
+}
+
+.header__link {
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: var(--font-weight);
+  padding: var(--spacing-small) var(--spacing-medium);
+  border-radius: var(--radius-full);
+  background-color: var(--color-background);
+}
+
+.header__link:hover {
+  background-color: var(--color-secondary);
+}
+
+.header__link:focus-visible {
+  outline: 3px solid var(--color-main);
+}
+
+/* Contenedor principal */
+.contenedor {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: var(--spacing-large);
+}
+
+/* Sistema de pestañas en la misma página usando :target (CSS puro) */
+.tab-panel {
+  display: none;
+}
+
+.tab-panel--default {
+  display: block;
+}
+
+body:has(.tab-panel:target) .tab-panel--default {
+  display: none;
+}
+
+.tab-panel:target {
+  display: block;
+}
+
+/* 2. HERO + BANNER CON CARRUSEL DE IMÁGENES EN CSS PURO */
+.hero {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-large);
+  padding: var(--spacing-large);
+  box-shadow: var(--shadow-medium);
+  text-align: center;
+  margin-bottom: var(--spacing-large);
+}
+
+.hero__radio {
+  display: none;
+}
+
+.hero__slides {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-medium);
+  margin-bottom: var(--spacing-medium);
+}
+
+.hero__slide {
+  display: none;
+  padding: var(--spacing-xl) var(--spacing-large);
+  border-radius: var(--radius-medium);
+}
+
+.hero__slide--ofertas {
+  background-color: var(--color-background);
+  border: 3px solid var(--color-secondary);
+}
+
+.hero__slide--novedades {
+  background-color: var(--color-background);
+  border: 3px solid var(--color-main);
+}
+
+.hero__slide--temporada {
+  background-color: var(--color-background);
+  border: 3px solid var(--color-accent);
+}
+
+/* Control del carrusel con inputs radio */
+#slide-1:checked ~ .hero__slides .hero__slide:nth-child(1),
+#slide-2:checked ~ .hero__slides .hero__slide:nth-child(2),
+#slide-3:checked ~ .hero__slides .hero__slide:nth-child(3) {
+  display: block;
+}
+
+.hero__badge {
+  display: inline-block;
+  background-color: var(--color-accent);
+  color: var(--color-text);
+  font-size: var(--font-small);
+  font-weight: var(--font-weight);
+  padding: var(--spacing-small) var(--spacing-medium);
+  border-radius: var(--radius-full);
+  margin-bottom: var(--spacing-small);
+}
+
+.hero__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-large);
+  font-weight: var(--font-weight);
+  margin-top: 0;
+  margin-bottom: var(--spacing-small);
+}
+
+.hero__description {
+  max-width: 620px;
+  margin: 0 auto var(--spacing-large);
+}
+
+.hero__image {
+  width: 100%;
+  max-width: 460px;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto var(--spacing-large);
+  border-radius: var(--radius-medium);
+  border: 3px solid var(--color-surface);
+  box-shadow: var(--shadow-small);
+}
+
+.hero__button {
+  margin: var(--spacing-small);
+}
+
+.hero__controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-small);
+}
+
+.hero__dot {
+  display: inline-block;
+  padding: var(--spacing-small) var(--spacing-medium);
+  font-size: var(--font-small);
+  font-weight: var(--font-weight);
+  background-color: var(--color-background);
+  border: 2px solid var(--color-main);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+}
+
+.hero__dot:hover {
+  background-color: var(--color-main);
+}
+
+#slide-1:checked ~ .hero__controls label[for="slide-1"],
+#slide-2:checked ~ .hero__controls label[for="slide-2"],
+#slide-3:checked ~ .hero__controls label[for="slide-3"] {
+  background-color: var(--color-secondary);
+  border-color: var(--color-secondary);
+}
+
+/* 3. CATEGORY */
+.category {
+  text-align: center;
+  margin-bottom: var(--spacing-large);
+}
+
+.category__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-large);
+}
+
+.category__list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-small);
+}
+
+.category__button {
+  display: inline-block;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-main);
+  border-radius: var(--radius-full);
+  padding: var(--spacing-small) var(--spacing-medium);
+  font-family: var(--font-body);
+  font-size: var(--font-base);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.category__button:hover {
+  background-color: var(--color-main);
+}
+
+.category__button:focus-visible {
+  outline: 3px solid var(--color-secondary);
+}
+
+.category__button--active {
+  background-color: var(--color-secondary);
+  border-color: var(--color-secondary);
+  font-weight: var(--font-weight);
+}
+
+/* 4. CARDS */
+.section-title {
+  font-family: var(--font-heading);
+  font-size: var(--font-large);
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: var(--spacing-large);
+}
+
+.cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-large);
+  margin-bottom: var(--spacing-large);
+}
+
+.card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-medium);
+  padding: var(--spacing-large);
+  box-shadow: var(--shadow-medium);
+  flex: 1 1 260px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.card--featured {
+  border: 3px solid var(--color-secondary);
+  box-shadow: var(--shadow-large);
+}
+
+.card__tag {
+  display: inline-block;
+  align-self: center;
+  background-color: var(--color-accent);
+  font-size: var(--font-small);
+  font-weight: var(--font-weight);
+  padding: var(--spacing-small) var(--spacing-medium);
+  border-radius: var(--radius-full);
+  margin-bottom: var(--spacing-small);
+}
+
+.card__image {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  background-color: var(--color-background);
+  border-radius: var(--radius-small);
+  margin-bottom: var(--spacing-medium);
+}
+
+.card__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-base);
+  font-weight: var(--font-weight);
+  margin: 0 0 var(--spacing-small);
+}
+
+.card__description {
+  font-size: var(--font-small);
+  margin: 0 0 var(--spacing-medium);
+  flex-grow: 1;
+}
+
+.card__price {
+  font-size: var(--font-large);
+  font-weight: var(--font-weight);
+  margin: 0 0 var(--spacing-medium);
+}
+
+.card__button {
+  width: 100%;
+}
+
+/* 5. FORM */
+.form {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-large);
+  padding: var(--spacing-large);
+  box-shadow: var(--shadow-medium);
+  max-width: 500px;
+  margin: 0 auto var(--spacing-large);
+}
+
+.form__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-large);
+  text-align: center;
+  margin-top: 0;
+}
+
+.form__group {
+  margin-bottom: var(--spacing-medium);
+  display: flex;
+  flex-direction: column;
+}
+
+.form__label {
+  font-weight: var(--font-weight);
+  font-size: var(--font-small);
+  margin-bottom: var(--spacing-small);
+}
+
+.form__input {
+  padding: var(--spacing-small);
+  font-family: var(--font-body);
+  font-size: var(--font-base);
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-main);
+  border-radius: var(--radius-small);
+}
+
+.form__input:hover:not(:disabled) {
+  border-color: var(--color-secondary);
+}
+
+.form__input:focus-visible {
+  outline: 3px solid var(--color-accent);
+}
+
+.form__input:disabled {
+  background-color: var(--color-background);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form__input--error {
+  border-color: var(--color-error);
+}
+
+.form__message {
+  font-size: var(--font-small);
+  margin-top: var(--spacing-small);
+  color: var(--color-error);
+}
+
+.form__message--success {
+  color: var(--color-success);
+}
+
+.form__button {
+  width: 100%;
+  margin-top: var(--spacing-small);
+}
+
+/* 6. FOOTER */
+.footer {
+  background-color: var(--color-surface);
+  padding: var(--spacing-large);
+  text-align: center;
+  box-shadow: var(--shadow-small);
+  margin-top: var(--spacing-xl);
+}
+
+.footer__text {
+  font-size: var(--font-small);
+  margin: 0 0 var(--spacing-small);
+}
+
+.footer__social {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-medium);
+}
+
+.footer__link {
+  color: var(--color-text);
+  font-size: var(--font-small);
+  font-weight: var(--font-weight);
+  text-decoration: none;
+  padding: var(--spacing-small) var(--spacing-medium);
+  background-color: var(--color-accent);
+  border-radius: var(--radius-small);
+}
+
+.footer__link:hover {
+  background-color: var(--color-secondary);
+}
+
+/* 7. BTN */
+.btn {
+  display: inline-block;
+  padding: var(--spacing-small) var(--spacing-large);
+  font-family: var(--font-heading);
+  font-size: var(--font-base);
+  font-weight: var(--font-weight);
+  color: var(--color-text);
+  border: none;
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-small);
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn--primary {
+  background-color: var(--color-main);
+}
+
+.btn--primary:hover:not(:disabled) {
+  background-color: var(--color-accent);
+}
+
+.btn--secondary {
+  background-color: var(--color-secondary);
+}
+
+.btn--secondary:hover:not(:disabled) {
+  background-color: var(--color-accent);
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--color-text);
+}
+
+.btn--disabled,
+.btn:disabled {
+  background-color: var(--color-background);
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}

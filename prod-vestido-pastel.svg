@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#f3e8ff"/>
+  <path d="M135 40 L185 40 L192 72 L212 138 L108 138 L128 72 Z" fill="#ffa8cc" stroke="#2c3e50" stroke-width="3"/>
+  <rect x="128" y="68" width="64" height="10" fill="#7cc0ff"/>
+  <text x="160" y="112" font-size="18" text-anchor="middle">🌸</text>
+</svg>

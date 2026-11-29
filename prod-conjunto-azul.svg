@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#e6f3ff"/>
+  <path d="M120 45 L145 35 Q160 45 175 35 L200 45 L215 75 L195 85 L188 68 L188 135 L132 135 L132 68 L125 85 L105 75 Z" fill="#7cc0ff" stroke="#2c3e50" stroke-width="3"/>
+  <circle cx="160" cy="88" r="14" fill="#ffffff"/>
+  <text x="160" y="93" font-size="16" text-anchor="middle">☁️</text>
+</svg>

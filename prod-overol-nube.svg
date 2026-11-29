@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#e6f7ff"/>
+  <rect x="132" y="55" width="56" height="50" rx="6" fill="#7cc0ff" stroke="#2c3e50" stroke-width="3"/>
+  <rect x="132" y="102" width="24" height="42" fill="#7cc0ff" stroke="#2c3e50" stroke-width="3"/>
+  <rect x="164" y="102" width="24" height="42" fill="#7cc0ff" stroke="#2c3e50" stroke-width="3"/>
+  <line x1="140" y1="35" x2="140" y2="55" stroke="#2c3e50" stroke-width="4"/>
+  <line x1="180" y1="35" x2="180" y2="55" stroke="#2c3e50" stroke-width="4"/>
+  <text x="160" y="85" font-size="16" text-anchor="middle">🧸</text>
+</svg>
